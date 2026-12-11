@@ -1,0 +1,15 @@
+family,scenario,top4,relegation,most_likely,change_pts
+Main model,"Full season, independent Poisson",0.02465,0.0,6,0.0
+Data window,Last 10 matches only,0.3286,0.0,5,30.395
+Data window,Recent matches weighted more (half-life 10),0.10115,0.0,6,7.650000000000001
+Trust in half-season strengths,Bootstrap uncertainty in strengths,0.05185,0.0,6,2.72
+Trust in half-season strengths,Pull every club toward average (10 matches' worth),0.0611,0.0,6,3.6450000000000005
+United's strength from here,United 10% better from here,0.07145,0.0,6,4.68
+United's strength from here,United 10% worse from here,0.0069,0.0,6,-1.775
+Home advantage,No home advantage,0.02495,0.0,6,0.030000000000000165
+Home advantage,Home advantage 10% smaller,0.02305,0.0,6,-0.15999999999999973
+Home advantage,Home advantage 10% larger,0.0268,0.0,6,0.21500000000000025
+Home advantage,Home advantage doubled,0.02695,0.0,6,0.23000000000000034
+Schedule adjustment,Strengths fit by Poisson regression,0.027,0.0,6,0.23500000000000015
+Promoted clubs,Promoted clubs pulled halfway to average,0.02315,0.0,6,-0.1499999999999998
+Draw model,Dixon-Coles (rho = -0.10),0.024,0.0,6,-0.06499999999999978

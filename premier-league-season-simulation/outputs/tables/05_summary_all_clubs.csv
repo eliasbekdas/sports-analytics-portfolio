@@ -1,0 +1,21 @@
+club,top4,relegation,most_likely,expected_points
+Liverpool,0.9999999999999999,0.0,1,100.1848
+Manchester City,0.9987999999999999,0.0,2,90.08435
+Tottenham Hotspur,0.96355,0.0,3,83.34745
+Chelsea,0.8169,0.0,4,78.56465
+Arsenal,0.19605,0.0,5,72.266
+Manchester United,0.024650000000000002,0.0,6,66.32705
+Leicester City,5e-05,0.0,7,55.2554
+Watford,0.0,0.0,8,51.882
+Wolverhampton Wanderers,0.0,0.0,8,51.8761
+Everton,0.0,5e-05,9,50.80705
+West Ham United,0.0,0.0,11,49.61905
+Bournemouth,0.0,0.0002,13,47.4721
+Brighton & Hove Albion,0.0,0.00025,13,47.1504
+Crystal Palace,0.0,0.0059499999999999996,14,42.0533
+Newcastle United,0.0,0.175,15,33.6476
+Southampton,0.0,0.2385,16,32.93485
+Cardiff City,0.0,0.34555,17,31.89235
+Burnley,0.0,0.36475,18,31.5651
+Fulham,0.0,0.8824500000000001,19,25.0729
+Huddersfield Town,0.0,0.9873000000000001,20,20.02815
