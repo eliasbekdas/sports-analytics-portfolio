@@ -1,0 +1,66 @@
+playerID,pitcher_name,yearID,age,IP,IP_prior,IP_prior2,IP_next_filled,GS_next_filled,next_season_status
+hernali01,Livan Hernandez,2005,30,246.3,255.0,233.3,216.0,34.0,played_mlb
+colonba01,Bartolo Colon,2005,32,222.7,208.3,242.0,56.3,10.0,played_mlb
+radkebr01,Brad Radke,2005,32,200.7,219.7,212.3,162.3,28.0,played_mlb
+carpech01,Chris Carpenter,2006,31,221.7,241.7,182.0,6.0,1.0,played_mlb
+hernali01,Livan Hernandez,2006,31,216.0,246.3,255.0,204.3,33.0,played_mlb
+davisdo02,Doug Davis,2006,30,203.3,222.7,207.3,192.7,33.0,played_mlb
+hallaro01,Roy Halladay,2007,30,225.3,220.0,141.7,246.0,33.0,played_mlb
+hudsoti01,Tim Hudson,2007,31,224.3,218.3,192.0,142.0,22.0,played_mlb
+vazquja01,Javier Vazquez,2007,30,216.7,202.7,215.7,208.3,33.0,played_mlb
+arroybr01,Bronson Arroyo,2007,30,210.7,240.7,205.3,200.0,34.0,played_mlb
+hernali01,Livan Hernandez,2007,32,204.3,216.0,246.3,180.0,31.0,played_mlb
+hallaro01,Roy Halladay,2008,31,246.0,225.3,220.0,239.0,32.0,played_mlb
+oswalro01,Roy Oswalt,2008,30,208.7,212.0,220.7,181.3,30.0,played_mlb
+vazquja01,Javier Vazquez,2008,31,208.3,216.7,202.7,219.3,32.0,played_mlb
+lillyte01,Ted Lilly,2008,32,204.7,207.0,181.7,177.0,27.0,played_mlb
+arroybr01,Bronson Arroyo,2008,31,200.0,210.7,240.7,220.3,33.0,played_mlb
+hallaro01,Roy Halladay,2009,32,239.0,246.0,225.3,250.7,33.0,played_mlb
+leecl02,Cliff Lee,2009,30,231.7,223.3,97.3,212.3,28.0,played_mlb
+arroybr01,Bronson Arroyo,2009,32,220.3,200.0,210.7,215.7,33.0,played_mlb
+vazquja01,Javier Vazquez,2009,32,219.3,208.3,216.7,157.3,26.0,played_mlb
+buehrma01,Mark Buehrle,2009,30,213.3,218.7,201.0,210.3,33.0,played_mlb
+burneaj01,A. J. Burnett,2009,32,207.0,221.3,165.7,186.7,33.0,played_mlb
+dempsry01,Ryan Dempster,2009,32,200.0,206.7,66.7,215.3,34.0,played_mlb
+leecl02,Cliff Lee,2010,31,212.3,231.7,223.3,232.7,32.0,played_mlb
+buehrma01,Mark Buehrle,2010,31,210.3,213.3,218.7,205.3,31.0,played_mlb
+guthrje01,Jeremy Guthrie,2010,31,209.3,200.0,190.7,208.0,32.0,played_mlb
+garlajo01,Jon Garland,2010,30,200.0,204.0,196.7,54.0,9.0,played_mlb
+harenda01,Dan Haren,2011,30,238.3,235.0,229.3,176.7,30.0,played_mlb
+sabatcc01,CC Sabathia,2011,30,237.3,237.7,230.0,200.0,28.0,played_mlb
+leecl02,Cliff Lee,2011,32,232.7,212.3,231.7,211.0,30.0,played_mlb
+wilsocj01,C. J. Wilson,2011,30,223.3,204.0,73.7,202.3,34.0,played_mlb
+myersbr01,Brett Myers,2011,30,216.0,223.7,70.7,65.3,0.0,played_mlb
+saundjo01,Joe Saunders,2011,30,212.0,203.3,186.0,174.7,28.0,played_mlb
+guthrje01,Jeremy Guthrie,2011,32,208.0,209.3,200.0,181.7,29.0,played_mlb
+buehrma01,Mark Buehrle,2011,32,205.3,210.3,213.3,202.3,31.0,played_mlb
+lewisco01,Colby Lewis,2011,31,200.3,201.0,,105.0,16.0,played_mlb
+shielja02,James Shields,2012,30,227.7,249.3,203.3,228.7,34.0,played_mlb
+wilsocj01,C. J. Wilson,2012,31,202.3,223.3,204.0,212.3,33.0,played_mlb
+sabatcc01,CC Sabathia,2012,31,200.0,237.3,237.7,211.0,32.0,played_mlb
+shielja02,James Shields,2013,31,228.7,227.7,249.3,227.0,34.0,played_mlb
+verlaju01,Justin Verlander,2013,30,218.3,238.3,251.0,206.0,32.0,played_mlb
+wilsocj01,C. J. Wilson,2013,32,212.3,202.3,223.3,175.7,31.0,played_mlb
+sabatcc01,CC Sabathia,2013,32,211.0,200.0,237.3,46.0,8.0,played_mlb
+shielja02,James Shields,2014,32,227.0,228.7,227.7,202.3,33.0,played_mlb
+wainwad01,Adam Wainwright,2014,32,227.0,241.7,198.7,28.0,4.0,played_mlb
+lestejo01,Jon Lester,2014,30,219.7,213.3,205.3,205.0,32.0,played_mlb
+verlaju01,Justin Verlander,2014,31,206.0,218.3,238.3,133.3,20.0,played_mlb
+hamelco01,Cole Hamels,2014,30,204.7,220.0,215.3,212.3,32.0,played_mlb
+scherma01,Max Scherzer,2015,30,228.7,220.3,214.3,228.3,34.0,played_mlb
+greinza01,Zack Greinke,2015,31,222.7,202.3,177.7,158.7,26.0,played_mlb
+samarje01,Jeff Samardzija,2015,30,214.0,219.7,213.7,203.3,32.0,played_mlb
+hamelco01,Cole Hamels,2015,31,212.3,204.7,220.0,200.7,32.0,played_mlb
+lestejo01,Jon Lester,2015,31,205.0,219.7,213.3,202.7,32.0,played_mlb
+priceda01,David Price,2016,30,230.0,220.3,248.3,74.7,11.0,played_mlb
+scherma01,Max Scherzer,2016,31,228.3,228.7,220.3,200.7,31.0,played_mlb
+cuetojo01,Johnny Cueto,2016,30,219.7,212.0,243.7,147.3,25.0,played_mlb
+klubeco01,Corey Kluber,2016,30,215.0,222.0,235.7,203.7,29.0,played_mlb
+samarje01,Jeff Samardzija,2016,31,203.3,214.0,219.7,207.7,32.0,played_mlb
+lestejo01,Jon Lester,2016,32,202.7,205.0,219.7,180.7,32.0,played_mlb
+hamelco01,Cole Hamels,2016,32,200.7,212.3,204.7,148.0,24.0,played_mlb
+samarje01,Jeff Samardzija,2017,32,207.7,203.3,214.0,44.7,10.0,played_mlb
+klubeco01,Corey Kluber,2017,31,203.7,215.0,222.0,215.0,33.0,played_mlb
+scherma01,Max Scherzer,2017,32,200.7,228.3,228.7,220.7,33.0,played_mlb
+degroja01,Jacob deGrom,2018,30,217.0,201.3,148.0,204.0,32.0,played_mlb
+klubeco01,Corey Kluber,2018,32,215.0,203.7,215.0,35.7,7.0,played_mlb
