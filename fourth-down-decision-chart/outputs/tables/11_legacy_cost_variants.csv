@@ -1,0 +1,13 @@
+assumption,wins_per_season
+main,0.5843
+"chart built on EP, priced in WP",0.5355
+grouped conversion rates,0.6047
+conversion -3 pts,0.4723
+conversion +3 pts,0.729
+FG make -5 pts,0.6064
+FG make +5 pts,0.5732
+punts 3 yds longer,0.5216
+punts 3 yds shorter,0.6712
+2024-25 data only,0.6732
+old kickoff spot,0.5521
+legacy overlap read as Own 40-49,0.6124

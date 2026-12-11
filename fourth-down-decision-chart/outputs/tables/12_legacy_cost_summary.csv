@@ -1,0 +1,12 @@
+item,value
+main estimate (wins per season),0.5843
+bootstrap 5th percentile,0.5117
+bootstrap 95th percentile,0.6857
+lowest modeling-choice variant,0.4723
+highest modeling-choice variant,0.729
+headline range low,0.45
+headline range high,0.75
+team-season 10th percentile,0.3974
+team-season 90th percentile,0.7863
+governed fourth downs per team-season,94.5859
+share of observed fourth downs where charts disagree,0.3617
