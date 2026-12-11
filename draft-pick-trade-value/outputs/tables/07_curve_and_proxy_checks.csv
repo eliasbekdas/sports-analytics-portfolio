@@ -1,0 +1,6 @@
+check,hold,down_net,up_net,down_pct,up_pct,ranking
+"main: exponential, AV, 2000-15",45.394,7.954,-22.874,17.521,-50.389,down > hold > up
+"moving window +/- 5, AV, 2000-15",45.233,6.807,-23.034,15.048,-50.923,down > hold > up
+"exponential, AV, all 21 classes",44.251,8.154,-23.104,18.427,-52.212,down > hold > up
+"exponential, seasons started, 2000-15",6.155,1.115,-3.073,18.119,-49.932,down > hold > up
+"exponential, AV, 2008-15 only",44.062,8.096,-22.787,18.373,-51.715,down > hold > up
