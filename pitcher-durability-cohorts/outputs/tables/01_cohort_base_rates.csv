@@ -1,0 +1,5 @@
+cohort,definition,n,pitchers,one_season_rate,n_two_season,two_season_rate,n_three_season,three_season_rate,median_age,median_IP
+1. Standard,"Ages 29-33, 198-238 IP, 2000-18",213,116,0.7418,208,0.5288,201,0.3731,31.0,211.0
+2. Workload history,"Ages 29-33, 190+ IP each of last 3 seasons, 2000-18",116,60,0.7759,113,0.5752,110,0.3818,31.0,212.3333
+3. Strict,"Ages 30-32, 200+ IP this and last season, 2005-18",65,35,0.7846,63,0.6667,60,0.5167,31.0,213.3333
+4. Broad,"Ages 28-34, 180+ IP, 1995-18",699,269,0.6967,682,0.4751,657,0.3242,30.0,203.0

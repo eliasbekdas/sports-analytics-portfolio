@@ -1,0 +1,17 @@
+criterion,setting,n,rate
+workload floor (IP this season),170+,440,0.6932
+workload floor (IP this season),180+,368,0.7038
+workload floor (IP this season),190+,291,0.732
+workload floor (IP this season),200+,211,0.782
+workload floor (IP this season),210+,128,0.8203
+workload floor (IP this season),220+,60,0.8333
+workload floor (IP this season),230+,25,0.92
+age band,31-31,48,0.7083
+age band,30-32,129,0.7364
+age band,29-33,213,0.7418
+age band,28-34,304,0.7401
+age band,27-35,399,0.7444
+time window (first season),1995-2018,295,0.7356
+time window (first season),2000-2018,213,0.7418
+time window (first season),2005-2018,159,0.7547
+time window (first season),2010-2018,97,0.7629

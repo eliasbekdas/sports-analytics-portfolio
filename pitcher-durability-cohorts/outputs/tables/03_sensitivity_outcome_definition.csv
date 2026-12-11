@@ -1,0 +1,8 @@
+outcome,rate,n
+any MLB appearance next season,0.9859,213
+100+ IP,0.8545,213
+150+ IP (main),0.7418,213
+25+ starts,0.7465,213
+150+ IP and 25+ starts,0.7324,213
+180+ IP,0.6009,213
+30+ starts,0.6056,213
